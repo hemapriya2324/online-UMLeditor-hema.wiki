@@ -1,11 +1,11 @@
-Welcome to the online-UMLeditor-hema wiki!
+**Welcome to the online-UMLeditor-hema wiki!**
 
-Comments and directives
+**Comments and directives**
 The following syntax supports comments and directives out of the original UML syntax. They are similar to other languages' inline comments, starting with a double slash.
 
 Directives are required for modifying the rendering behavior and shall be placed at the beginning of the file, before any UML statement. The type directive is the unique mandatory one.
 
-This is the list of valid directives:
+**This is the list of valid directives:**
 
 type: Mandatory, specifies the diagram type.
 Valid values:
@@ -35,7 +35,7 @@ Valid values: true, false
 Default: false
 Example: // {generate:true}
 
-Class diagram
+**Class diagram**
 
 Item	Example
 Class	[Customer]
@@ -65,7 +65,7 @@ Example
 [DeliveryMethod]^[National]
 [DeliveryMethod]^[International]
 
-class diagram example
+**class diagram example**
 
 Notes:
 The note: indicator defines note elements that can be associated to other elements with a simple hyphen.
@@ -76,7 +76,7 @@ A non-standard syntax has been added for supporting association classes. For any
 
 [Invoice]<*-*>[Products][Invoice Item]
 
-Use-case diagram
+**Use-case diagram**
 
 Item	Example
 Use Case	(Login)
@@ -107,7 +107,7 @@ Example
 [Site Maintainer]-(Post New Event to the Web Site)
 [User]-(View Events)
 
-use-case diagram
+**use-case diagram**
 
 Notes:
 Unlike the class diagram syntax, the notes shall be surrounded by parenthesis rather than brackets.
@@ -133,7 +133,7 @@ Example
 |b|->(Add Tea Bag)->(Add Milk)->|c|->(Pour Water)
 (Pour Water)->(end)
 
-activity diagram
+**activity diagram**
 
 Notes:
 start and end are special labels (case-sensitive).
@@ -162,9 +162,9 @@ Note	(state)-(note: a note here)
 (Simulator paused)[Data requested]->(Log retrieval|do / output log)
 (Log retrieval)->(end)
 
-state diagram
+**state diagram**
 
-Deployment diagram
+**Deployment diagram**
 
 Item	Example
 Node	[node1]
@@ -185,7 +185,7 @@ Note	[node1]-[note: a note here]
 [Policy Server]-[Directory Server]
 [Policy Server]-[Underwriting & Rating Server]
 
-deployment diagram
+**deployment diagram**
 
 Notes:
 The deployment diagram currently doesn't allow nesting nodes or components
@@ -208,7 +208,7 @@ Example
 [:Computer]downloadEmail>[:Server]
 [:Computer]deleteOldEmail>[:Server]
 
-sequence diagram
+**sequence diagram**
 
 Notes
 Open activation box at source [Source](message>[Dest]
@@ -217,7 +217,7 @@ Close activation at dest [Source]message>)[Dest]
 Close activation at source [Source])message>[Dest]
 Cancel activation box [Source])X
 
-Package diagram
+**Package diagram**
 
 Item	Example
 Package	[package1]
@@ -238,11 +238,9 @@ Note	[package1]-[note: a note here]
 [Policy Server]-[Directory Server]
 [Policy Server]-[Underwriting & Rating Server]
 
-package diagram
+**package diagram**
 
 Notes:
 The package diagram currently doesn't allow nesting packages or classes
 Color codes
 Colors can be specified as hex values with the form #RRGGBB or with names. The names correspond to the X11 color coding.
-
-The complete list of color names can be found at Wikipedia
